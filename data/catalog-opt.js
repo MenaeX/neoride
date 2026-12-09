@@ -370,7 +370,8 @@ const CATALOG = [
   "opt": 154000,
   "stock": "in",
   "src": [
-   "drop"
+   "drop",
+   "koptom"
   ],
   "pop": 0,
   "hit": false,
