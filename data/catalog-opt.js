@@ -762,15 +762,14 @@ const CATALOG = [
   "price": 119900,
   "mrc": 119900,
   "opt": 97400,
-  "stock": "opt",
+  "stock": "in",
   "src": [
-   "drop",
    "koptom"
   ],
   "pop": 0,
   "hit": false,
   "new": false,
-  "warranty": false,
+  "warranty": true,
   "img": "img/электрокутер-kugoo-r2.jpg",
   "gallery": [
    "img/электрокутер-kugoo-r2.jpg",

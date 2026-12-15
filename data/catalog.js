@@ -1506,15 +1506,14 @@ const CATALOG = [
   "brand": "Kugoo",
   "cat": "скутер",
   "price": 119900,
-  "stock": "no",
+  "stock": "in",
   "src": [
-   "drop",
    "koptom"
   ],
   "pop": 0,
   "hit": false,
   "new": false,
-  "warranty": false,
+  "warranty": true,
   "img": "img/электрокутер-kugoo-r2.jpg",
   "gallery": [
    "img/электрокутер-kugoo-r2.jpg",
