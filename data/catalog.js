@@ -569,7 +569,7 @@ const CATALOG = [
   "price": 67900,
   "stock": "no",
   "src": [
-   "k2025"
+   "koptom"
   ],
   "pop": 1386,
   "hit": true,
